@@ -12,7 +12,11 @@ A simple Java calculator Maven project with a JUnit 5 unit test and a GitHub Act
 ## Build and Test
 
 ```bash
-mvn test
+# Linux / macOS
+./mvnw test
+
+# Windows
+.\mvnw.cmd test
 ```
 
 ## Run the Calculator
